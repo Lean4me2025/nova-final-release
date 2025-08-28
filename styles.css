@@ -1,0 +1,6 @@
+body { font-family: Arial, sans-serif; background: #f9f9f9; margin: 0; padding: 0; }
+h1, h2 { text-align: center; }
+button { display: block; margin: 20px auto; padding: 10px 20px; }
+#traits-container { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
+.trait { border: 1px solid #ccc; border-radius: 5px; padding: 10px; cursor: pointer; background: #fff; }
+.trait.selected { background: #cce5ff; border-color: #3399ff; }

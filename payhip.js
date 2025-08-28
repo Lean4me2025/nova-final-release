@@ -1,0 +1,1 @@
+// Placeholder for Payhip integration if needed
